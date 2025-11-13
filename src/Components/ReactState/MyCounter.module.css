@@ -1,0 +1,36 @@
+/* Main container */
+.componentWrapper {
+  background-color: #dcdcdc; 
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+/* Green button */
+button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 25px;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+/* Text for both counters */
+.componentDisplay {
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 15px;
+  color: #000;
+}
+

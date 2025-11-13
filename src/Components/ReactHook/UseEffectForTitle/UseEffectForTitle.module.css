@@ -1,0 +1,35 @@
+/* Overall wrapper styling */
+.componentWrapper {
+  background-color: #d3d3d3;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Green button styling */
+button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 20px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 20px;
+}
+
+/* Hover effect for button */
+button:hover {
+  background-color: #218838;
+}
+
+/* Text displaying the count */
+.componentDisplay {
+  font-size: 26px;
+  font-weight: bold;
+  color: #000;
+}
